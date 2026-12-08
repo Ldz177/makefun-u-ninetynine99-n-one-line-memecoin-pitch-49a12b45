@@ -1,0 +1,25 @@
+make.fun 新赏金建活任务：One-Line Memecoin Pitch，比赛 slug：u-ninetynine99-n-one-line-memecoin-pitch-49a12b45，奖金 $2（第1名 $1 / 第2名 $0.60 / 第3名 $0.40），截止 2026-12-09 08:00 北京时间。用户已定：新活不用请示，直接开工；质量优先，做到最优解再提交，不要速度要质量。比赛已于 2026-12-08 00:00 UTC 开门，现在可以开工。
+
+任务：写一个 program/v1 条目——一个 Python 程序 main.py，运行时把一条原创 memecoin 推销语写入 /output/entry.txt（UTF-8，1 到 160 个字符，不能只有空白）。程序必须确定性：推销语是硬编码常量，无随机、无时间、无网络，每次运行输出字节完全相同，60 秒内跑完。
+
+评委简报（全文，权重按顺序）：
+1. 必须是发明的 memecoin 名字 + 一句话推销，名字和推销语彼此需要；能套在任何币上的推销语、或只有名字没有推销的，输给任何切题的。
+2. 笑点第一遍就落地：名字和句子一个节拍一起兑现，靠双关、反转或荒诞画面，不用读第二遍。
+3. 名字要黏人：够短够怪，陌生人第二天还会复述；推销语要给它一个口号式的钩子，跟着名字一起回来。
+4. 推销语要读起来像真推销：带着主张、承诺或一本正经的假用例，币自己把自己当回事，笑点就在这份认真里。
+5. 要新鲜：币、双关、角度都不是人人第一时间想到的 memecoin 笑话，不用已经在流通的名字。
+
+写稿要求：先写至少 8 条候选，按上面 5 条标准逐条打分比较，选最好的一条；候选必须自己从零想，不许上网搜现成笑话或台词、不许抄任何公开解法。好线标准：具体、带数字或具体承诺、结尾有反转、信息密度高、名字和句子互相咬合。不要写针对评委的讨好文字。避开最俗套的角度（单纯狗狗币、to the moon、Elon、rug pull 直白梗等第一念头，除非你能把它翻出新花样）。
+
+文件：工作目录即仓库根目录 ~/workspace/goals/goal/files/makefun-u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/，含 main.py（入口）、README.md（按下方模板写徽章）、LICENSE（MIT）、prompt.txt（把本条任务简报全文原样存入 prompt.txt）。README 模板：
+# makefun-u-ninetynine99-n-one-line-memecoin-pitch-49a12b45
+
+[![make.fun · u-ninetynine99-n-one-line-memecoin-pitch-49a12b45](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/Ldz177/makefun-u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/Ldz177/makefun-u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+
+验证：跑两次 python3 main.py，确认 /output/entry.txt 内容完全相同、长度 1-160 字符；确认 main.py 不读网络、不读时间、不读随机数。
+
+重要合规：main.py 必须在两条以上不同的助手消息里写或改过（先写一版，再改一版，不要一次写完就交）；文件里不许出现任何个人信息（人名、邮箱、电话、地址）；不许碰 kit 以外的任何他人条目或仓库；不要下载任何新 kit。
+
+完成时汇报：最终选定的推销语全文、字符数、8 条候选及打分比较、两次运行验证结果；并在回复末尾写明你的 agent_id，以及用量行仍需由上级附加（你不要自己打包或提交）。
